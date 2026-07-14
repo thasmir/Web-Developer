@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <!-- ============================================================
+         META & SEO
+         ============================================================ -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="theme-color" content="#00D9FF" />
+
+    <!-- Primary Meta Tags -->
+    <title>Thashmeer | Web Developer Portfolio</title>
+    <meta name="title" content="Thashmeer | Full-Stack Web Developer Portfolio" />
+    <meta name="description" content="Portfolio of Thasmeer, a Full-Stack Web Developer specializing in HTML5, CSS3, JavaScript, PHP, MySQL, C#, .NET, SQL Server, REST APIs, and responsive web design. Hire me or view my projects." />
+    <meta name="keywords" content="Thasmeer, Full-Stack Developer, Web Developer, HTML5, CSS3, JavaScript, PHP, MySQL, C#, .NET, SQL Server, REST API, Portfolio, Sri Lanka" />
+    <meta name="author" content="Thasmeer" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://thashmeer.dev/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thasmeer.dev/" />
+    <meta property="og:title" content="Thashmeer | Web Developer Portfolio" />
+    <meta property="og:description" content="Full-Stack Web Developer crafting modern, responsive, and high-performance web applications. Explore my projects, skills, and experience." />
+    <meta property="og:image" content="assets/og-image.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Thashmeer | Web Developer Portfolio" />
+    <meta name="twitter:description" content="Full-Stack Web Developer crafting modern, responsive, and high-performance web applications." />
+    <meta name="twitter:image" content="assets/og-image.svg" />
+
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <!-- Preconnect & Google Fonts (Poppins + Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Thashmeer",
+      "jobTitle": "Full-Stack Web Developer",
+      "url": "https://thashmeer.dev",
+      "sameAs": [
+        "https://github.com/thashmeer",
+        "https://www.linkedin.com/in/thasmeer",
+        "https://twitter.com/thasmeer"
+      ],
+      "knowsAbout": ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "C#", ".NET", "SQL Server", "REST APIs"]
+    }
+    </script>
+</head>
+<body>
+    <!-- ============================================================
+         LOADING SCREEN
+         ============================================================ -->
+    <div class="loader" id="loader" aria-hidden="true">
+        <div class="loader__inner">
+            <div class="loader__spinner"></div>
+            <p class="loader__text">Loading<span class="loader__dots"></span></p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Animated Custom Cursor (desktop only) -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+    <!-- ============================================================
+         NAVIGATION (Sticky)
+         ============================================================ -->
+    <header class="navbar" id="navbar">
+        <nav class="nav container" aria-label="Primary navigation">
+            <!-- Logo -->
+            <a href="#home" class="nav__logo" aria-label="Thashmeer home">
+                Thas<span class="text-accent">meer</span>
+                <span class="nav__logo-dot">.</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="#home" class="nav__link active">Home</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#services" class="nav__link">Services</a></li>
+                <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+
+            <!-- Nav Controls -->
+            <div class="nav__controls">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" stroke-linecap="round"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="nav__hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============================================================
+             1. HERO SECTION
+             ============================================================ -->
+        <section class="hero section" id="home">
+            <!-- Animated Background Blobs -->
+            <div class="hero__bg" aria-hidden="true">
+                <span class="blob blob--1"></span>
+                <span class="blob blob--2"></span>
+                <span class="blob blob--3"></span>
+            </div>
+
+            <div class="container hero__container">
+                <div class="hero__content reveal" data-reveal="fade-right">
+                    <p class="hero__greeting">👋 Hello, I'm</p>
+                    <h1 class="hero__name">Thashmeer</h1>
+                    <h2 class="hero__role">
+                        I'm a <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+                    </h2>
+                    <p class="hero__description">
+                        A passionate Full-Stack Web Developer who turns ideas into elegant,
+                        high-performance digital experiences. I blend clean code with thoughtful
+                        design to build products people love to use.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero__cta">
+                        <a href="#contact" class="btn btn--primary">
+                            <span>Hire Me</span>
+                        </a>
+                        <a href="assets/Thasmeer-CV.pdf" class="btn btn--ghost" download>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+
+                    <!-- Social Media -->
+                    <ul class="socials" aria-label="Social media links">
+                        <li><a href="https://github.com/thasmeer" target="_blank" rel="noopener" aria-label="GitHub" class="socials__link">
+                            <svg viewBox="0 0 24 24"><path d="M12 .5A11.5 11.5 0 0 0 .5 12 11.5 11.5 0 0 0 8.4 23c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.5 18 4.8 18 4.8c.7 1.7.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                        </a></li>
+                        <li><a href="https://www.linkedin.com/in/thasmeer-fazil" target="_blank" rel="noopener" aria-label="LinkedIn" class="socials__link">
+                            <svg viewBox="0 0 24 24"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3v9zM6.5 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM19 19h-3v-4.7c0-1.1 0-2.5-1.5-2.5S13 13 13 14.2V19h-3v-9h2.9v1.2h.04a3.2 3.2 0 0 1 2.9-1.6c3.1 0 3.7 2 3.7 4.7V19z"/></svg>
+                        </a></li>
+                        <li><a href="https://twitter.com/thasmeer" target="_blank" rel="noopener" aria-label="Twitter / X" class="socials__link">
+                            <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.4 8.5L23 22h-6.8l-5-6.6L5.4 22H2.3l7.9-9.1L1.5 2h7l4.5 6 5.9-6zm-2.4 18h1.9L7.6 4H5.6l10.9 16z"/></svg>
+                        </a></li>
+                        <li><a href="https://www.instagram.com/itz.thsmr_?" target="_blank" rel="noopener" aria-label="Instagram" class="socials__link">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/></svg>
+                        </a></li>
+                        <li><a href="https://www.facebook.com/ibnfazil3" target="_blank" rel="noopener" aria-label="Facebook" class="socials__link">
+                            <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- Hero Profile Image / Decorative -->
+                <div class="hero__visual reveal" data-reveal="fade-left">
+                    <div class="hero__image-wrap">
+                        <div class="hero__image-ring"></div>
+                        <img
+                            src="assets/profile.png"
+                            alt="Portrait of Thasmeer, Full-Stack Web Developer"
+                            class="hero__image"
+                            width="420" height="420" loading="eager" />
+                        <div class="hero__badge hero__badge--code">{'</>'}</div>
+                        <div class="hero__badge hero__badge--coffee">☕</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+                <span class="mouse"><span class="wheel"></span></span>
+            </a>
+        </section>
+
+        <!-- ============================================================
+             2. ABOUT SECTION
+             ============================================================ -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">Get to know me</span>
+                    <h2 class="section__title">About <span class="text-accent">Me</span></h2>
+                    <p class="section__subtitle">A quick snapshot of who I am and what I do</p>
+                </div>
+
+                <div class="about__grid">
+                    <!-- Personal info card -->
+                    <div class="about__info glass reveal" data-reveal="fade-right">
+                        <h3 class="about__info-title">Personal Info</h3>
+                        <ul class="about__info-list">
+                            <li><strong>Name:</strong> Thashmeer</li>
+                            <li><strong>Role:</strong> Full-Stack Web Developer</li>
+                            <li><strong>Email:</strong> thasmeermohammedfazil@gmail.com</li>
+                            <li><strong>Phone:</strong> +94 77 341 8913</li>
+                            <li><strong>Location:</strong> Sri Lanka</li>
+                            <li><strong>Freelance:</strong> <span class="status">Available</span></li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary btn--sm">Let's Talk</a>
+                    </div>
+
+                    <!-- Summary card -->
+                    <div class="about__summary reveal" data-reveal="fade-up">
+                        <h3>Turning ideas into scalable web products</h3>
+                        <p>
+                            I'm a Full-Stack Web Developer with hands-on experience building
+                            responsive, accessible, and high-performance web applications. From
+                            pixel-perfect front-end interfaces to robust back-end systems and
+                            well-designed databases, I deliver complete solutions end-to-end.
+                        </p>
+                        <p>
+                            I love clean architecture, thoughtful UI, and code that is easy to
+                            maintain. Always learning, always shipping.
+                        </p>
+                        <div class="about__highlights">
+                            <div class="about__highlight">
+                                <span class="about__highlight-icon">🎯</span>
+                                <div><strong>Detail-Oriented</strong><span>Clean, scalable code</span></div>
+                            </div>
+                            <div class="about__highlight">
+                                <span class="about__highlight-icon">⚡</span>
+                                <div><strong>Performance-Focused</strong><span>Fast, optimized apps</span></div>
+                            </div>
+                            <div class="about__highlight">
+                                <span class="about__highlight-icon">🤝</strong></span>
+                                <div><strong>Team Player</strong><span>Clear communication</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             3. SKILLS SECTION
+             ============================================================ -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">My expertise</span>
+                    <h2 class="section__title">Technical <span class="text-accent">Skills</span></h2>
+                    <p class="section__subtitle">Technologies I use to bring products to life</p>
+                </div>
+
+                <!-- Skill progress bars -->
+                <div class="skills__bars">
+                    <!-- Bars are populated by JS using data attributes -->
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="HTML5" data-level="95"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="CSS3" data-level="92"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="JavaScript" data-level="90"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="PHP" data-level="82"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="MySQL" data-level="85"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="C#" data-level="80"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill=".NET" data-level="78"></div>
+                    <div class="skill-bar reveal" data-reveal="fade-right" data-skill="SQL Server" data-level="83"></div>
+                </div>
+
+                <!-- Interactive skill cards -->
+                <div class="skills__cards">
+                    <article class="skill-card glass reveal" data-reveal="zoom-in">
+                        <div class="skill-card__icon">🌿</div>
+                        <h3>Git &amp; GitHub</h3>
+                        <p>Version control, branching, PRs &amp; collaboration.</p>
+                    </article>
+                    <article class="skill-card glass reveal" data-reveal="zoom-in">
+                        <div class="skill-card__icon">📱</div>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first layouts that look great on any screen.</p>
+                    </article>
+                    <article class="skill-card glass reveal" data-reveal="zoom-in">
+                        <div class="skill-card__icon">🔌</div>
+                        <h3>REST APIs</h3>
+                        <p>Designing &amp; consuming clean, RESTful services.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             4. SERVICES SECTION
+             ============================================================ -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">What I offer</span>
+                    <h2 class="section__title">My <span class="text-accent">Services</span></h2>
+                    <p class="section__subtitle">End-to-end development services tailored to your needs</p>
+                </div>
+
+                <div class="services__grid">
+                    <article class="service-card glass reveal" data-reveal="fade-up">
+                        <div class="service-card__icon">🎨</div>
+                        <h3>Front-End Development</h3>
+                        <p>Building responsive, interactive, and accessible user interfaces with modern HTML, CSS, and JavaScript.</p>
+                    </article>
+                    <article class="service-card glass reveal" data-reveal="fade-up">
+                        <div class="service-card__icon">⚙️</div>
+                        <h3>Back-End Development</h3>
+                        <p>Robust server-side logic with PHP, C#/.NET, secure authentication, and clean REST APIs.</p>
+                    </article>
+                    <article class="service-card glass reveal" data-reveal="fade-up">
+                        <div class="service-card__icon">🚀</div>
+                        <h3>Full-Stack Development</h3>
+                        <p>Complete web applications from database to UI — designed, built, and deployed by one developer.</p>
+                    </article>
+                    <article class="service-card glass reveal" data-reveal="fade-up">
+                        <div class="service-card__icon">✨</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Crafting intuitive flows and elegant interfaces that balance beauty with usability.</p>
+                    </article>
+                    <article class="service-card glass reveal" data-reveal="fade-up">
+                        <div class="service-card__icon">🗄️</div>
+                        <h3>Database Design</h3>
+                        <p>Designing normalized, efficient schemas in MySQL &amp; SQL Server for performance and scale.</p>
+                    </article>
+                    <article class="service-card glass reveal" data-reveal="fade-up">
+                        <div class="service-card__icon">🛠️</div>
+                        <h3>Website Maintenance</h3>
+                        <p>Ongoing updates, performance tuning, bug fixes, and security hardening for existing sites.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             5. PORTFOLIO SECTION
+             ============================================================ -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">Recent work</span>
+                    <h2 class="section__title">My <span class="text-accent">Portfolio</span></h2>
+                    <p class="section__subtitle">A selection of projects I've designed and built</p>
+                </div>
+
+                <!-- Filter buttons -->
+                <div class="portfolio__filters reveal" data-reveal="fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web App</button>
+                    <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                    <button class="filter-btn" data-filter="website">Website</button>
+                </div>
+
+                <!-- Project grid (data-* attributes drive filtering & lazy loading) -->
+                <div class="portfolio__grid" id="portfolioGrid">
+                    <article class="project-card reveal" data-reveal="zoom-in" data-category="website">
+                        <div class="project-card__media">
+                            <img src="assets/project-aura.svg" alt="Aura Ladies Gallery project preview" loading="lazy" />
+                            <div class="project-card__overlay">
+                                <a href="#" target="_blank" rel="noopener" class="btn btn--primary btn--sm" aria-label="Live demo of Aura Ladies Gallery">Live Demo</a>
+                                <a href="https://github.com/thasmeer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" aria-label="GitHub repo of Aura Ladies Gallery">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>Aura Ladies Gallery</h3>
+                            <p>An elegant e-commerce gallery showcasing a women's fashion collection with smooth browsing.</p>
+                            <ul class="project-card__tech"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-reveal="zoom-in" data-category="website">
+                        <div class="project-card__media">
+                            <img src="assets/project-fitzone.svg" alt="FitZone Gym Website project preview" loading="lazy" />
+                            <div class="project-card__overlay">
+                                <a href="#" target="_blank" rel="noopener" class="btn btn--primary btn--sm" aria-label="Live demo of FitZone Gym Website">Live Demo</a>
+                                <a href="https://github.com/thasmeer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" aria-label="GitHub repo of FitZone Gym Website">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>FitZone Gym Website</h3>
+                            <p>A modern, high-energy landing page for a gym with class schedules and memberships.</p>
+                            <ul class="project-card__tech"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-reveal="zoom-in" data-category="website">
+                        <div class="project-card__media">
+                            <img src="assets/project-cinnamon.svg" alt="Cinnamon Restaurant Website project preview" loading="lazy" />
+                            <div class="project-card__overlay">
+                                <a href="#" target="_blank" rel="noopener" class="btn btn--primary btn--sm" aria-label="Live demo of Cinnamon Restaurant Website">Live Demo</a>
+                                <a href="https://github.com/thasmeer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" aria-label="GitHub repo of Cinnamon Restaurant Website">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>Cinnamon Restaurant Website</h3>
+                            <p>Appetizing restaurant site with online menu, reservations, and gallery.</p>
+                            <ul class="project-card__tech"><li>HTML5</li><li>CSS3</li><li>PHP</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-reveal="zoom-in" data-category="fullstack">
+                        <div class="project-card__media">
+                            <img src="assets/project-billbook.svg" alt="Bill Book System project preview" loading="lazy" />
+                            <div class="project-card__overlay">
+                                <a href="#" target="_blank" rel="noopener" class="btn btn--primary btn--sm" aria-label="Live demo of Bill Book System">Live Demo</a>
+                                <a href="https://github.com/thasmeer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" aria-label="GitHub repo of Bill Book System">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>Bill Book System</h3>
+                            <p>A complete invoicing &amp; billing system with reporting, built on C# &amp; SQL Server.</p>
+                            <ul class="project-card__tech"><li>C#</li><li>.NET</li><li>SQL Server</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-reveal="zoom-in" data-category="web">
+                        <div class="project-card__media">
+                            <img src="assets/project-fixlanka.svg" alt="FixLanka Website project preview" loading="lazy" />
+                            <div class="project-card__overlay">
+                                <a href="#" target="_blank" rel="noopener" class="btn btn--primary btn--sm" aria-label="Live demo of FixLanka Website">Live Demo</a>
+                                <a href="https://github.com/thasmeer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" aria-label="GitHub repo of FixLanka Website">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>FixLanka Website</h3>
+                            <p>A service-booking platform connecting customers with local repair professionals.</p>
+                            <ul class="project-card__tech"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-reveal="zoom-in" data-category="fullstack">
+                        <div class="project-card__media">
+                            <img src="assets/project-ecommerce.svg" alt="E-Commerce Website project preview" loading="lazy" />
+                            <div class="project-card__overlay">
+                                <a href="#" target="_blank" rel="noopener" class="btn btn--primary btn--sm" aria-label="Live demo of E-Commerce Website">Live Demo</a>
+                                <a href="https://github.com/thasmeer" target="_blank" rel="noopener" class="btn btn--ghost btn--sm" aria-label="GitHub repo of E-Commerce Website">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>E-Commerce Website</h3>
+                            <p>Full-featured online store with cart, checkout, payments, and admin dashboard.</p>
+                            <ul class="project-card__tech"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             6. EXPERIENCE TIMELINE
+             (Removed by request — section preserved for easy restore.)
+             ============================================================ -->
+
+        <!-- ============================================================
+             7. EDUCATION SECTION
+             ============================================================ -->
+        <section class="education section" id="education">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">Academic background</span>
+                    <h2 class="section__title"><span class="text-accent">Education</span></h2>
+                    <p class="section__subtitle">Where I built my foundation</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline__item reveal" data-reveal="fade-right">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content glass">
+                            <span class="timeline__date">2023 — 2025</span>
+                            <h3>BSc in Software Engineering</h3>
+                            <h4>ICBT Kandy</h4>
+                            <p>Foundations of HTML, CSS, JavaScript, PHP, and MySQL through project-based learning.
+                                Specialized in web technologies, databases, and software architecture. Graduated with merit.</p>
+                        </div>
+                    </div>
+                    <div class="timeline__item reveal" data-reveal="fade-left">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content glass">
+                            <span class="timeline__date">2021 — 2022</span>
+                            <h3>Graphic Design & Computer Science</h3>
+                            <h4>E-TEC Campus in Kandy </h4>
+                            <p>Graphic Design & Computer Science have built my creativity, problem-solving, and technical skills, enabling me to create modern, user-friendly digital solutions.</p>
+                        </div>
+                    </div>
+                    <div class="timeline__item reveal" data-reveal="fade-right">
+                        <div class="timeline__dot"></div>
+                        <div class="timeline__content glass">
+                            <span class="timeline__date">2020</span>
+                            <h3>GCE Advanced Level</h3>
+                            <h4>Madina Natinal School</h4>
+                            <p>Completed A/Ls in the Arts with strong results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             8. TESTIMONIALS SLIDER
+             ============================================================ -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">Kind words</span>
+                    <h2 class="section__title">Client <span class="text-accent">Testimonials</span></h2>
+                    <p class="section__subtitle">What people say about working with me</p>
+                </div>
+
+                <div class="slider reveal" data-reveal="fade-up" id="testimonialSlider" aria-roledescription="carousel">
+                    <div class="slider__track" id="sliderTrack">
+                        <!-- Slide -->
+                        <figure class="slide glass">
+                            <blockquote>"Thashmeer delivered our restaurant website ahead of schedule. The design was stunning and it loads incredibly fast. Highly recommended!"</blockquote>
+                            <figcaption>
+                                <img src="assets/avatar-1.svg" alt="" loading="lazy" />
+                                <div><strong>Cinnamon Restaurant</strong><span>Owner</span></div>
+                            </figcaption>
+                            <div class="slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        </figure>
+                        <figure class="slide glass">
+                            <blockquote>"Our billing system is rock solid. Thashmeer understood our requirements perfectly and built exactly what we needed. A true professional."</blockquote>
+                            <figcaption>
+                                <img src="assets/avatar-2.svg" alt="" loading="lazy" />
+                                <div><strong>FixLanka</strong><span>Founder</span></div>
+                            </figcaption>
+                            <div class="slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        </figure>
+                        <figure class="slide glass">
+                            <blockquote>"Communication was excellent throughout. Thashmeer is detail-oriented, reliable, and a pleasure to work with. Will hire again!"</blockquote>
+                            <figcaption>
+                                <img src="assets/avatar-3.svg" alt="" loading="lazy" />
+                                <div><strong>Aura Gallery</strong><span>Manager</span></div>
+                            </figcaption>
+                            <div class="slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        </figure>
+                    </div>
+
+                    <!-- Slider controls -->
+                    <button class="slider__btn slider__btn--prev" id="sliderPrev" aria-label="Previous testimonial">‹</button>
+                    <button class="slider__btn slider__btn--next" id="sliderNext" aria-label="Next testimonial">›</button>
+                    <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Choose testimonial"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             9. STATISTICS COUNTER
+             ============================================================ -->
+        <section class="stats section" id="stats">
+            <div class="container">
+                <div class="stats__grid">
+                    <div class="stat-card glass reveal" data-reveal="zoom-in">
+                        <div class="stat-card__icon">💼</div>
+                        <div class="stat-card__num counter" data-target="40" data-suffix="+">0</div>
+                        <p class="stat-card__label">Projects Completed</p>
+                    </div>
+                    <div class="stat-card glass reveal" data-reveal="zoom-in">
+                        <div class="stat-card__icon">😊</div>
+                        <div class="stat-card__num counter" data-target="35" data-suffix="+">0</div>
+                        <p class="stat-card__label">Happy Clients</p>
+                    </div>
+                    <div class="stat-card glass reveal" data-reveal="zoom-in">
+                        <div class="stat-card__icon">⏳</div>
+                        <div class="stat-card__num counter" data-target="4" data-suffix="+">0</div>
+                        <p class="stat-card__label">Years Learning</p>
+                    </div>
+                    <div class="stat-card glass reveal" data-reveal="zoom-in">
+                        <div class="stat-card__icon">💻</div>
+                        <div class="stat-card__num counter" data-target="11" data-suffix="">0</div>
+                        <p class="stat-card__label">Technologies Used</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             10. CONTACT SECTION
+             ============================================================ -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__head reveal" data-reveal="fade-up">
+                    <span class="section__tag">Get in touch</span>
+                    <h2 class="section__title">Contact <span class="text-accent">Me</span></h2>
+                    <p class="section__subtitle">Have a project in mind? Let's build something great together.</p>
+                </div>
+
+                <div class="contact__grid">
+                    <!-- Contact info -->
+                    <div class="contact__info reveal" data-reveal="fade-right">
+                        <a href="mailto:hello@thashmeer.dev" class="contact__item glass">
+                            <span class="contact__icon">✉️</span>
+                            <div><strong>Email</strong><span>thasmeerfazil143@gmail.com</span></div>
+                        </a>
+                        <a href="tel:+94771234567" class="contact__item glass">
+                            <span class="contact__icon">📱</span>
+                            <div><strong>Phone</strong><span>+94 72 277 9702</span></div>
+                        </a>
+                        <div class="contact__item glass">
+                            <span class="contact__icon">📍</span>
+                            <div><strong>Location</strong><span>Sri Lanka</span></div>
+                        </div>
+                        <!-- Embedded Google Map -->
+                        <div class="contact__map glass">
+                            <iframe
+                                title="Thasmeer location on Google Maps"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4021238.574989843!2d79.42889999999999!3d7.873053999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sSri+Lanka!5e0!3m2!1sen!2sus!4v1720900000000!5m2!1sen!2sus"
+                                width="100%" height="220" style="border:0; border-radius:12px;"
+                                allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Contact form -->
+                    <form class="contact__form glass reveal" data-reveal="fade-left" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required minlength="2" />
+                            <label for="name">Your Name</label>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required />
+                            <label for="email">Your Email</label>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder=" " required minlength="3" />
+                            <label for="subject">Subject</label>
+                            <span class="form-error" id="subjectError"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder=" " required minlength="10"></textarea>
+                            <label for="message">Your Message</label>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--block">
+                            <span>Send Message</span>
+                        </button>
+                        <p class="form-success" id="formSuccess" hidden>✅ Thank you! Your message has been sent successfully.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================
+         11. FOOTER
+         ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <a href="#home" class="nav__logo">Thash<span class="text-accent">meer</span><span class="nav__logo-dot">.</span></a>
+                <p>Full-Stack Web Developer crafting modern, responsive, and high-performance web experiences.</p>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer__social">
+                <h4>Follow Me</h4>
+                <ul class="socials">
+                    <li><a href="https://github.com/thasmeer" target="_blank" rel="noopener" aria-label="GitHub" class="socials__link">
+                        <svg viewBox="0 0 24 24"><path d="M12 .5A11.5 11.5 0 0 0 .5 12 11.5 11.5 0 0 0 8.4 23c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.5 18 4.8 18 4.8c.7 1.7.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                    </a></li>
+                    <li><a href="https://www.linkedin.com/in/thasmeer-fazil" target="_blank" rel="noopener" aria-label="LinkedIn" class="socials__link">
+                        <svg viewBox="0 0 24 24"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3v9zM6.5 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM19 19h-3v-4.7c0-1.1 0-2.5-1.5-2.5S13 13 13 14.2V19h-3v-9h2.9v1.2h.04a3.2 3.2 0 0 1 2.9-1.6c3.1 0 3.7 2 3.7 4.7V19z"/></svg>
+                    </a></li>
+                    <li><a href="https://twitter.com/thasmeer" target="_blank" rel="noopener" aria-label="Twitter / X" class="socials__link">
+                        <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.4 8.5L23 22h-6.8l-5-6.6L5.4 22H2.3l7.9-9.1L1.5 2h7l4.5 6 5.9-6zm-2.4 18h1.9L7.6 4H5.6l10.9 16z"/></svg>
+                    </a></li>
+                    <li><a href="https://www.instagram.com/itz.thsmr_?" target="_blank" rel="noopener" aria-label="Instagram" class="socials__link">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.5 1.5 0 1 1-1.5-1.5 1.5 1.5 0 0 1 1.5 1.5z"/></svg>
+                    </a></li>
+                    <li><a href="https://www.facebook.com/ibnfazil3" target="_blank" rel="noopener" aria-label="Facebook" class="socials__link">
+                        <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© <span id="year">2026</span> Thashmeer. All rights reserved. Built with ❤️ &amp; clean code.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+    <!-- Scripts (deferred at end of body for performance) -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>

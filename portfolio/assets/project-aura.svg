@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Aura Ladies Gallery">
+  <defs>
+    <linearGradient id="aura" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9a9e"/><stop offset="100%" stop-color="#fad0c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#1a1224"/>
+  <rect x="0" y="0" width="800" height="120" fill="url(#aura)" opacity="0.85"/>
+  <text x="40" y="75" font-family="Poppins, Arial" font-size="42" font-weight="800" fill="#fff">Aura Ladies Gallery</text>
+  <g>
+    <rect x="40" y="160" width="220" height="290" rx="14" fill="#2a1a35"/>
+    <rect x="290" y="160" width="220" height="290" rx="14" fill="url(#aura)"/>
+    <rect x="540" y="160" width="220" height="290" rx="14" fill="#3a2a45"/>
+  </g>
+  <text x="40" y="475" font-family="monospace" font-size="20" fill="#fad0c4">&lt;fashion /&gt;</text>
+</svg>

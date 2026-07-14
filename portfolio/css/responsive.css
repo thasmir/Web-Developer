@@ -1,0 +1,232 @@
+/* =================================================================
+   THASMEER PORTFOLIO — RESPONSIVE STYLESHEET (responsive.css)
+   ----------------------------------------------------------------
+   Mobile-first approach. Breakpoints go from small → large.
+   Ordered: 480 → 640 → 768 → 992 → 1200 → 1400
+   ================================================================= */
+
+/* =========================================================
+   BASE MOBILE (< 640px) — defaults already mobile-friendly
+   Hide custom cursor on touch devices
+   ========================================================= */
+@media (hover: none), (pointer: coarse) {
+    .cursor,
+    .cursor-dot { display: none !important; }
+}
+
+/* =========================================================
+   ≥ 480px  — Large phones
+   ========================================================= */
+@media (max-width: 480px) {
+    .section { padding: 70px 0; }
+    .container { padding-inline: 18px; }
+
+    .hero__cta { flex-direction: column; align-items: stretch; }
+    .hero__cta .btn { width: 100%; }
+
+    .hero__badge { display: none; } /* avoid overflow on tiny screens */
+
+    .about__highlights { grid-template-columns: 1fr; }
+
+    .contact__form,
+    .about__info { padding: 22px; }
+
+    .slide { padding: 36px 22px; }
+    .slide blockquote { font-size: 1.05rem; }
+
+    .slider__btn { width: 40px; height: 40px; font-size: 1.4rem; }
+    .slider__btn--prev { left: 4px; }
+    .slider__btn--next { right: 4px; }
+
+    .back-to-top { bottom: 18px; right: 18px; }
+}
+
+/* =========================================================
+   ≤ 768px  — Tablets & mobile navigation
+   ========================================================= */
+@media (max-width: 768px) {
+    :root { --nav-h: 64px; }
+
+    /* ---- Mobile slide-in navigation ---- */
+    .nav__hamburger { display: flex; }
+
+    .nav__menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: min(80vw, 320px);
+        height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        padding: 40px;
+        background: var(--nav-bg);
+        backdrop-filter: blur(22px) saturate(180%);
+        -webkit-backdrop-filter: blur(22px) saturate(180%);
+        border-left: 1px solid var(--glass-border);
+        box-shadow: -10px 0 40px rgba(0, 0, 0, 0.3);
+        transition: right 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        z-index: 999;
+    }
+    .nav__menu.open { right: 0; }
+    .nav__link {
+        display: block;
+        padding: 14px 18px;
+        font-size: 1.1rem;
+        border-radius: 12px;
+    }
+    .nav__link:hover { background: var(--glass-bg); }
+    .nav__link::after { display: none; }
+
+    /* Backdrop when menu open */
+    .nav__backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(2px);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.4s ease, visibility 0.4s ease;
+        z-index: 998;
+    }
+    .nav__backdrop.show { opacity: 1; visibility: visible; }
+
+    /* Body lock when menu open */
+    body.menu-open { overflow: hidden; }
+
+    /* ---- Hero stacks vertically ---- */
+    .hero__container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 36px;
+        padding-top: 30px;
+    }
+    .hero__content { order: 2; }
+    .hero__visual { order: 1; }
+    .hero__description { margin-inline: auto; }
+    .hero__cta { justify-content: center; }
+    .socials { justify-content: center; }
+
+    /* ---- About ---- */
+    .about__grid { grid-template-columns: 1fr; }
+
+    /* ---- Skills ---- */
+    .skills__bars { grid-template-columns: 1fr; }
+    .skills__cards { grid-template-columns: 1fr; }
+
+    /* ---- Services ---- */
+    .services__grid { grid-template-columns: 1fr; }
+
+    /* ---- Portfolio ---- */
+    .portfolio__grid { grid-template-columns: 1fr; }
+
+    /* ---- Timeline: switch to single column ---- */
+    .timeline::before { left: 20px; }
+    .timeline__item,
+    .timeline__item:nth-child(odd),
+    .timeline__item:nth-child(even) {
+        width: 100%;
+        left: 0;
+        padding: 12px 0 12px 50px;
+    }
+    .timeline__item:nth-child(odd) .timeline__dot,
+    .timeline__item:nth-child(even) .timeline__dot {
+        left: 12px;
+        right: auto;
+    }
+
+    /* ---- Stats ---- */
+    .stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    /* ---- Contact ---- */
+    .contact__grid { grid-template-columns: 1fr; }
+
+    /* ---- Footer ---- */
+    .footer__container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer__brand p { margin-inline: auto; }
+    .footer__links ul { justify-items: center; }
+    .footer__social .socials { justify-content: center; }
+}
+
+/* =========================================================
+   769px → 991px — Small laptops / large tablets (landscape)
+   ========================================================= */
+@media (min-width: 769px) and (max-width: 991px) {
+    .hero__container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+    }
+    .hero__description { margin-inline: auto; }
+    .hero__cta,
+    .socials { justify-content: center; }
+
+    .about__grid { grid-template-columns: 1fr; }
+    .services__grid { grid-template-columns: repeat(2, 1fr); }
+    .portfolio__grid { grid-template-columns: repeat(2, 1fr); }
+    .skills__cards { grid-template-columns: repeat(2, 1fr); }
+    .stats__grid { grid-template-columns: repeat(2, 1fr); }
+    .contact__grid { grid-template-columns: 1fr; }
+    .footer__container { grid-template-columns: 1fr 1fr; }
+}
+
+/* =========================================================
+   992px → 1199px — Standard desktops
+   ========================================================= */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .services__grid { grid-template-columns: repeat(2, 1fr); }
+    .portfolio__grid { grid-template-columns: repeat(2, 1fr); }
+    .stats__grid { grid-template-columns: repeat(4, 1fr); }
+    .hero__name { font-size: 4rem; }
+}
+
+/* =========================================================
+   ≥ 1200px — Large desktops
+   ========================================================= */
+@media (min-width: 1200px) {
+    .container { padding-inline: 32px; }
+}
+
+/* =========================================================
+   ≥ 1400px — Extra-large screens (subtle polish)
+   ========================================================= */
+@media (min-width: 1400px) {
+    :root { --container: 1320px; }
+    .hero__name { font-size: 5.5rem; }
+    body { font-size: 1.05rem; }
+}
+
+/* =========================================================
+   Print styles
+   ========================================================= */
+@media print {
+    .navbar,
+    .nav__controls,
+    .back-to-top,
+    .scroll-progress,
+    .scroll-down,
+    .loader,
+    .cursor,
+    .cursor-dot,
+    .project-card__overlay,
+    .slider__btn { display: none !important; }
+
+    body { background: #fff; color: #000; }
+    .glass, .card-bg { background: #fff !important; box-shadow: none !important; }
+    .section { padding: 20px 0; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+}
+
+/* =========================================================
+   Landscape phones (short height) — keep hero compact
+   ========================================================= */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 500px) {
+    .hero { min-height: auto; padding: 100px 0 60px; }
+    .hero__visual { display: none; }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Bill Book System">
+  <defs>
+    <linearGradient id="bb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D9FF"/><stop offset="100%" stop-color="#6C5CE7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0d1320"/>
+  <rect x="0" y="0" width="800" height="120" fill="url(#bb)" opacity="0.9"/>
+  <text x="40" y="75" font-family="Poppins, Arial" font-size="42" font-weight="800" fill="#00131a">Bill Book System</text>
+  <!-- dashboard mockup -->
+  <rect x="40" y="160" width="200" height="290" rx="14" fill="#161d2e"/>
+  <rect x="270" y="160" width="490" height="80" rx="14" fill="#1c2440"/>
+  <rect x="270" y="260" width="490" height="190" rx="14" fill="#161d2e"/>
+  <!-- chart bars -->
+  <rect x="310" y="360" width="40" height="70" rx="4" fill="#00D9FF"/>
+  <rect x="370" y="320" width="40" height="110" rx="4" fill="#6C5CE7"/>
+  <rect x="430" y="280" width="40" height="150" rx="4" fill="#00D9FF"/>
+  <rect x="490" y="340" width="40" height="90" rx="4" fill="#6C5CE7"/>
+  <rect x="550" y="300" width="40" height="130" rx="4" fill="#00D9FF"/>
+  <text x="80" y="210" font-family="monospace" font-size="18" fill="#00D9FF">$ 12,480</text>
+  <text x="80" y="260" font-family="monospace" font-size="14" fill="#9aa6bd">Total Revenue</text>
+  <text x="300" y="210" font-family="monospace" font-size="18" fill="#6C5CE7">Invoices ▲ 24%</text>
+</svg>

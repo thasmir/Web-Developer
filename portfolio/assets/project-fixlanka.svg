@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="FixLanka Website">
+  <defs>
+    <linearGradient id="fl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7971e"/><stop offset="100%" stop-color="#ffd200"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#1a1408"/>
+  <rect x="0" y="0" width="800" height="120" fill="url(#fl)" opacity="0.9"/>
+  <text x="40" y="75" font-family="Poppins, Arial" font-size="42" font-weight="800" fill="#1a1408">FixLanka</text>
+  <text x="40" y="180" font-family="Poppins, Arial" font-size="28" fill="#fff" font-weight="600">Book trusted local pros</text>
+  <g>
+    <rect x="40" y="220" width="170" height="220" rx="14" fill="#2a2010"/>
+    <text x="125" y="320" text-anchor="middle" font-size="60">🔧</text>
+    <rect x="230" y="220" width="170" height="220" rx="14" fill="#2a2010"/>
+    <text x="315" y="320" text-anchor="middle" font-size="60">⚡</text>
+    <rect x="420" y="220" width="170" height="220" rx="14" fill="#2a2010"/>
+    <text x="505" y="320" text-anchor="middle" font-size="60">🚿</text>
+    <rect x="610" y="220" width="150" height="220" rx="14" fill="#f7971e"/>
+    <text x="685" y="320" text-anchor="middle" font-size="60">🛠️</text>
+  </g>
+</svg>
